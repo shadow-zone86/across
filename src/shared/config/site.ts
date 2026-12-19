@@ -27,8 +27,36 @@ export const BRAND_ROLE = 'Росатом · строительный компл
 // Data
 // =============================================================================
 
-export const DATA_UPDATED_LABEL = '18 декабря 2026';
-export const DATA_UPDATED_ISO = '2026-12-18';
+const DATA_TIME_ZONE = 'Europe/Moscow';
+const dataUpdatedParts = new Intl.DateTimeFormat('en-US', {
+  day: '2-digit',
+  month: '2-digit',
+  year: 'numeric',
+  timeZone: DATA_TIME_ZONE,
+})
+  .formatToParts(new Date())
+  .reduce<Record<string, string>>((acc, part) => {
+    acc[part.type] = part.value;
+    return acc;
+  }, {});
+const dataUpdatedDate = new Date(
+  Date.UTC(
+    Number(dataUpdatedParts.year),
+    Number(dataUpdatedParts.month) - 1,
+    Number(dataUpdatedParts.day),
+  ),
+);
+
+export const DATA_UPDATED_ISO =
+  `${dataUpdatedParts.year}-${dataUpdatedParts.month}-${dataUpdatedParts.day}`;
+export const DATA_UPDATED_LABEL = new Intl.DateTimeFormat('ru-RU', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+  timeZone: 'UTC',
+})
+  .format(dataUpdatedDate)
+  .replace(/\s*г\.$/, '');
 
 // =============================================================================
 // Motion
