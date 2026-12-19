@@ -84,7 +84,7 @@
         </div>
 
         <p class="project-modal__credit">
-          Фото: {{ project.photoCredit }}. {{ DATA_DISCLAIMER }}
+          Фото: {{ project.photoCredit }}
         </p>
       </div>
     </div>
@@ -107,7 +107,6 @@ import type {
   ProjectStageState,
   ProjectStatusMeta,
 } from '@/entities/project';
-import { DATA_DISCLAIMER } from '@/shared/config/site';
 import { scrollToSection } from '@/shared/lib/dom/scrollToSection';
 import { formatPowerMw } from '@/shared/lib/format/formatNumber';
 import type { IconName } from '@/shared/model/types';

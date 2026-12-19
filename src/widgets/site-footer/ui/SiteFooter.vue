@@ -53,18 +53,14 @@
         <div class="site-footer__col">
           <p class="site-footer__col-title">О прототипе</p>
           <ul class="site-footer__list">
-            <li class="site-footer__meta">Nuxt 4 · статическая генерация</li>
             <li class="site-footer__meta">Шрифт Rosatom · локально</li>
             <li class="site-footer__meta">Версия {{ appVersion }}</li>
           </ul>
         </div>
       </div>
 
-      <p class="site-footer__disclaimer">{{ DATA_DISCLAIMER }}</p>
-
       <div class="site-footer__bottom">
         <p>© 2026 Атомстрой. Демо-прототип.</p>
-        <p>Интерфейсный концепт · только фронтенд</p>
       </div>
     </AppContainer>
   </footer>
@@ -72,7 +68,6 @@
 
 <script setup lang="ts">
 import {
-  DATA_DISCLAIMER,
   DATA_UPDATED_LABEL,
   EXTERNAL_LINKS,
   MAIN_NAV,
@@ -199,22 +194,15 @@ const { appVersion } = useRuntimeConfig().public;
   color: $color-text-muted;
 }
 
-.site-footer__disclaimer {
-  padding-top: 24px;
-  margin-top: clamp(32px, 4vw, 48px);
-  font-size: $font-size-xs;
-  line-height: 1.55;
-  color: $color-text-soft;
-  border-top: 1px solid $color-border;
-}
-
 .site-footer__bottom {
   @include flex-between(center, $spacing-md);
 
   flex-wrap: wrap;
-  padding-top: 18px;
+  padding-top: 24px;
+  margin-top: clamp(32px, 4vw, 48px);
   font-size: $font-size-xs;
   color: $color-text-soft;
+  border-top: 1px solid $color-border;
 }
 
 @include media-max-lg {
