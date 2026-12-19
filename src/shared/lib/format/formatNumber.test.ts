@@ -12,6 +12,11 @@ describe('formatNumber', () => {
     expect(formatNumber(0)).toBe('0');
   });
 
+  it('ставит знак минус перед отрицательными числами', () => {
+    expect(formatNumber(-1234)).toBe('−1\u00A0234');
+    expect(formatNumber(-70)).toBe('−70');
+  });
+
   it('форматирует дробные значения с запятой', () => {
     expect(formatDecimal(37.965)).toBe('38,0');
     expect(formatDecimal(12.345, 2)).toBe('12,35');
