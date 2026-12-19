@@ -1,0 +1,32 @@
+@use '../palette' as *;
+@use '../variables' as *;
+@use 'flex' as *;
+@use 'transition' as *;
+@use 'interactive' as *;
+@use 'a11y' as *;
+
+/// Ссылка-действие со стрелкой: акцентный цвет и сдвиг стрелки при наведении.
+@mixin link-arrow {
+  @include inline-flex(row, flex-start, center, nowrap, $spacing-xs);
+  @include transition(color, $duration-base, $ease-standard);
+
+  color: $color-accent-text;
+
+  [aria-hidden='true'] {
+    @include transition(transform, $duration-base, $ease-standard);
+  }
+
+  @include hover-only {
+    &:hover {
+      color: $color-accent-text-hover;
+
+      [aria-hidden='true'] {
+        transform: translateX(3px);
+      }
+    }
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}

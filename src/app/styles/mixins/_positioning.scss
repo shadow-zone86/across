@@ -1,0 +1,17 @@
+/// Абсолютный слой поверх родителя (декор, видео, состояние загрузки).
+@mixin overlay($z-index: null) {
+  position: absolute;
+  inset: 0;
+
+  @if $z-index != null {
+    z-index: $z-index;
+  }
+}
+
+/// Центрирование абсолютного элемента.
+@mixin absolute-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}

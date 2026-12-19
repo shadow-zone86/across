@@ -1,0 +1,31 @@
+@use '../variables' as *;
+
+@mixin margin($top: null, $right: null, $bottom: null, $left: null) {
+  @if $top != null { margin-top: $top; }
+
+  @if $right != null { margin-right: $right; }
+
+  @if $bottom != null { margin-bottom: $bottom; }
+
+  @if $left != null { margin-left: $left; }
+}
+
+@mixin padding($top: null, $right: null, $bottom: null, $left: null) {
+  @if $top != null { padding-top: $top; }
+
+  @if $right != null { padding-right: $right; }
+
+  @if $bottom != null { padding-bottom: $bottom; }
+
+  @if $left != null { padding-left: $left; }
+}
+
+@mixin padding-x($value) {
+  padding-left: $value;
+  padding-right: $value;
+}
+
+@mixin padding-y($value) {
+  padding-top: $value;
+  padding-bottom: $value;
+}

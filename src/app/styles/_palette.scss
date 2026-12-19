@@ -1,0 +1,95 @@
+// =============================================================================
+// Палитра проекта.
+// Единственный источник правды для цветов в SCSS — алиасы на CSS-переменные.
+// Значения живут в _theme.scss.
+// =============================================================================
+
+// --- Фоны ---
+$color-bg: var(--color-bg) !default;
+$color-bg-deep: var(--color-bg-deep) !default;
+$color-bg-elevated: var(--color-bg-elevated) !default;
+$color-bg-card: var(--color-bg-card) !default;
+$color-bg-card-hover: var(--color-bg-card-hover) !default;
+$color-navy: var(--color-navy) !default;
+$color-navy-bright: var(--color-navy-bright) !default;
+
+// --- Бренд ---
+$color-blue: var(--color-blue) !default;
+$color-sky: var(--color-sky) !default;
+$color-accent: var(--color-accent) !default;
+$color-accent-strong: var(--color-accent-strong) !default;
+$color-accent-soft: var(--color-accent-soft) !default;
+$color-accent-text: var(--color-accent-strong) !default;
+$color-accent-text-hover: var(--color-accent-soft) !default;
+$color-ice: var(--color-ice) !default;
+$color-white: var(--color-white) !default;
+
+// --- Текст ---
+$color-text-primary: var(--color-text-primary) !default;
+$color-text: var(--color-text) !default;
+$color-text-muted: var(--color-text-muted) !default;
+$color-text-soft: var(--color-text-soft) !default;
+
+// --- Семантика ---
+$color-mint: var(--color-mint) !default;
+$color-amber: var(--color-amber) !default;
+$color-violet: var(--color-violet) !default;
+$color-coral: var(--color-coral) !default;
+$color-success: var(--color-success) !default;
+
+// --- Границы и слои ---
+$color-border: var(--color-border) !default;
+$color-border-strong: var(--color-border-strong) !default;
+$color-border-accent: var(--color-border-accent) !default;
+$color-overlay: var(--color-overlay) !default;
+$color-overlay-strong: var(--color-overlay-strong) !default;
+$color-glass: var(--color-glass) !default;
+$color-glass-strong: var(--color-glass-strong) !default;
+
+// --- Прозрачные оттенки ---
+$color-white-04: var(--color-white-04) !default;
+$color-white-06: var(--color-white-06) !default;
+$color-white-08: var(--color-white-08) !default;
+$color-white-10: var(--color-white-10) !default;
+$color-white-12: var(--color-white-12) !default;
+$color-white-16: var(--color-white-16) !default;
+$color-white-24: var(--color-white-24) !default;
+$color-white-40: var(--color-white-40) !default;
+$color-white-60: var(--color-white-60) !default;
+$color-white-80: var(--color-white-80) !default;
+
+$color-accent-08: var(--color-accent-08) !default;
+$color-accent-12: var(--color-accent-12) !default;
+$color-accent-16: var(--color-accent-16) !default;
+$color-accent-24: var(--color-accent-24) !default;
+$color-accent-32: var(--color-accent-32) !default;
+
+$color-mint-12: var(--color-mint-12) !default;
+$color-mint-20: var(--color-mint-20) !default;
+$color-amber-12: var(--color-amber-12) !default;
+$color-amber-20: var(--color-amber-20) !default;
+$color-coral-12: var(--color-coral-12) !default;
+$color-coral-20: var(--color-coral-20) !default;
+
+$color-blue-10: var(--color-blue-10) !default;
+$color-blue-16: var(--color-blue-16) !default;
+$color-blue-24: var(--color-blue-24) !default;
+$color-navy-30: var(--color-navy-30) !default;
+$color-navy-50: var(--color-navy-50) !default;
+$color-navy-70: var(--color-navy-70) !default;
+$color-navy-85: var(--color-navy-85) !default;
+$color-bg-deep-80: var(--color-bg-deep-80) !default;
+$color-bg-deep-60: var(--color-bg-deep-60) !default;
+
+// --- Градиенты ---
+$gradient-primary: var(--gradient-primary) !default;
+$gradient-text: var(--gradient-text) !default;
+$gradient-card: var(--gradient-card) !default;
+$gradient-panel: var(--gradient-panel) !default;
+$gradient-hero-overlay: var(--gradient-hero-overlay) !default;
+
+// --- Тени ---
+$shadow-card: var(--shadow-card) !default;
+$shadow-glow: var(--shadow-glow) !default;
+$shadow-glow-strong: var(--shadow-glow-strong) !default;
+$shadow-inset: var(--shadow-inset) !default;

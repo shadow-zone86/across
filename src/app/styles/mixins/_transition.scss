@@ -1,0 +1,17 @@
+@use 'sass:list';
+@use 'sass:meta';
+@use '../variables' as *;
+
+@mixin transition($properties: all, $duration: $duration-base, $easing: $ease-standard) {
+  @if meta.type-of($properties) == list {
+    $value: ();
+
+    @each $property in $properties {
+      $value: list.append($value, $property $duration $easing, comma);
+    }
+
+    transition: $value;
+  } @else {
+    transition: $properties $duration $easing;
+  }
+}

@@ -1,0 +1,106 @@
+// =============================================================================
+// Тёмная тема «Атомный контур».
+// Палитра опирается на фирменные цвета Росатома:
+// #1f2466 (тёмно-синий), #007dd9 (синий), #4a96d2 (голубой), #3c3c3b (текст).
+// Все цвета компонентов — только через CSS-переменные из этого файла.
+// =============================================================================
+
+:root,
+[data-atom-theme='dark'] {
+  color-scheme: dark;
+
+  // --- Фоны ---
+  --color-bg: #050919;
+  --color-bg-deep: #030614;
+  --color-bg-elevated: #0a1134;
+  --color-bg-card: #0c143d;
+  --color-bg-card-hover: #111b4f;
+  --color-navy: #1f2466;
+  --color-navy-bright: #2a3182;
+
+  // --- Бренд ---
+  --color-blue: #007dd9;
+  --color-sky: #4a96d2;
+  --color-accent: #2f9bff;
+  --color-accent-strong: #66d9ff;
+  --color-accent-soft: #b9e7ff;
+  --color-ice: #e6f4ff;
+
+  // --- Текст ---
+  --color-text-primary: #f5f9ff;
+  --color-text: #c7d5f2;
+  --color-text-muted: #8fa3cc;
+  --color-text-soft: #6478a8;
+  --color-white: #fff;
+
+  // --- Семантика ---
+  --color-mint: #43e0b0;
+  --color-amber: #ffc46b;
+  --color-violet: #9c8bff;
+  --color-coral: #ff6b8a;
+  --color-success: #43e0b0;
+
+  // --- Границы ---
+  --color-border: rgb(148 183 255 / 16%);
+  --color-border-strong: rgb(148 183 255 / 30%);
+  --color-border-accent: rgb(102 217 255 / 45%);
+
+  // --- Слои и стекло ---
+  --color-overlay: rgb(3 6 20 / 78%);
+  --color-overlay-strong: rgb(3 6 20 / 92%);
+  --color-glass: rgb(10 17 52 / 72%);
+  --color-glass-strong: rgb(10 17 52 / 92%);
+
+  // --- Прозрачные оттенки ---
+  --color-white-04: rgb(255 255 255 / 4%);
+  --color-white-06: rgb(255 255 255 / 6%);
+  --color-white-08: rgb(255 255 255 / 8%);
+  --color-white-10: rgb(255 255 255 / 10%);
+  --color-white-12: rgb(255 255 255 / 12%);
+  --color-white-16: rgb(255 255 255 / 16%);
+  --color-white-24: rgb(255 255 255 / 24%);
+  --color-white-40: rgb(255 255 255 / 40%);
+  --color-white-60: rgb(255 255 255 / 60%);
+  --color-white-80: rgb(255 255 255 / 80%);
+
+  --color-accent-08: rgb(47 155 255 / 8%);
+  --color-accent-12: rgb(47 155 255 / 12%);
+  --color-accent-16: rgb(47 155 255 / 16%);
+  --color-accent-24: rgb(47 155 255 / 24%);
+  --color-accent-32: rgb(47 155 255 / 32%);
+
+  --color-mint-12: rgb(67 224 176 / 12%);
+  --color-mint-20: rgb(67 224 176 / 20%);
+  --color-amber-12: rgb(255 196 107 / 12%);
+  --color-amber-20: rgb(255 196 107 / 20%);
+  --color-coral-12: rgb(255 107 138 / 12%);
+  --color-coral-20: rgb(255 107 138 / 20%);
+
+  --color-blue-10: rgb(0 125 217 / 10%);
+  --color-blue-16: rgb(0 125 217 / 16%);
+  --color-blue-24: rgb(0 125 217 / 24%);
+  --color-navy-30: rgb(31 36 102 / 30%);
+  --color-navy-50: rgb(31 36 102 / 50%);
+  --color-navy-70: rgb(31 36 102 / 70%);
+  --color-navy-85: rgb(31 36 102 / 85%);
+  --color-bg-deep-80: rgb(3 6 20 / 80%);
+  --color-bg-deep-60: rgb(3 6 20 / 60%);
+
+  // --- Градиенты ---
+  --gradient-primary: linear-gradient(135deg, #007dd9 0%, #2f9bff 55%, #66d9ff 100%);
+  --gradient-text: linear-gradient(100deg, #f5f9ff 0%, #b9e7ff 48%, #66d9ff 100%);
+  --gradient-card: linear-gradient(155deg, rgb(31 36 102 / 58%) 0%, rgb(12 20 61 / 62%) 48%, rgb(5 9 25 / 55%) 100%);
+  --gradient-panel: linear-gradient(150deg, rgb(16 25 74 / 86%) 0%, rgb(8 14 44 / 82%) 55%, rgb(5 9 25 / 92%) 100%);
+  --gradient-hero-overlay:
+    linear-gradient(90deg, rgb(5 9 25 / 96%) 0%, rgb(5 9 25 / 86%) 34%, rgb(5 9 25 / 42%) 68%, rgb(5 9 25 / 62%) 100%),
+    linear-gradient(180deg, rgb(5 9 25 / 72%) 0%, rgb(5 9 25 / 12%) 32%, rgb(5 9 25 / 72%) 78%, #050919 100%);
+
+  // --- Тени и свечение ---
+  --shadow-card: 0 24px 60px rgb(0 0 0 / 35%);
+  --shadow-glow: 0 0 42px rgb(47 155 255 / 32%);
+  --shadow-glow-strong: 0 0 90px rgb(47 155 255 / 48%);
+  --shadow-inset: inset 0 1px 0 rgb(255 255 255 / 8%);
+
+  // --- Типографика ---
+  --font-family-base: 'Rosatom', system-ui, -apple-system, 'Segoe UI', roboto, 'Helvetica Neue', arial, sans-serif;
+}

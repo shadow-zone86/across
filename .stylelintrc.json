@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json.schemastore.org/stylelintrc",
+  "extends": ["stylelint-config-standard-scss", "stylelint-config-recommended-vue/scss"],
+  "ignoreFiles": [
+    "node_modules/**",
+    ".nuxt/**",
+    ".output/**",
+    ".data/**",
+    "dist/**",
+    "coverage/**"
+  ],
+  "rules": {
+    "container-name-pattern": null,
+    "custom-property-empty-line-before": null,
+    "custom-property-pattern": null,
+    "no-descending-specificity": null,
+    "property-no-vendor-prefix": null,
+    "scss/at-if-no-null": null,
+    "scss/dollar-variable-empty-line-before": null,
+    "selector-class-pattern": [
+      "^[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z0-9]+(-[a-z0-9]+)*)?(--[a-z0-9]+(-[a-z0-9]+)*)?$",
+      {
+        "message": "Ожидается BEM-класс: block, block__element, block--modifier"
+      }
+    ],
+    "selector-pseudo-class-no-unknown": [
+      true,
+      {
+        "ignorePseudoClasses": ["deep", "global"]
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": ["src/**/*.vue"],
+      "rules": {
+        "color-no-hex": true
+      }
+    }
+  ]
+}

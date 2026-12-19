@@ -1,0 +1,52 @@
+@use '../variables' as *;
+@use 'media' as *;
+@use 'transition' as *;
+@use 'interactive' as *;
+
+/// Стеклянная панель: градиент, тонкая рамка и внутренний блик.
+@mixin glass-panel($radius: $radius-xl) {
+  background: $gradient-card;
+  border: 1px solid $color-border;
+  border-radius: $radius;
+  box-shadow: $shadow-card, $shadow-inset;
+  backdrop-filter: blur(18px);
+}
+
+/// Базовая поверхность карточки: фон, рамка и радиус.
+@mixin surface-card($radius: $radius-lg) {
+  background: $color-bg-card;
+  border: 1px solid $color-border;
+  border-radius: $radius;
+}
+
+/// Hover-подъём карточки-ссылки. Доп. эффекты передаются через `@content`.
+@mixin card-lift {
+  @include transition((border-color, box-shadow, transform), $duration-base, $ease-standard);
+
+  @include hover-only {
+    &:hover {
+      border-color: $color-border-accent;
+      box-shadow: $shadow-card, $shadow-glow;
+      transform: translateY(-4px);
+
+      @content;
+    }
+  }
+}
+
+/// Адаптивная сетка карточек.
+@mixin cards-grid($columns: 3, $gap: $spacing-lg) {
+  display: grid;
+  grid-template-columns: repeat($columns, minmax(0, 1fr));
+  gap: $gap;
+
+  @if $columns >= 3 {
+    @include media-max-lg {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include media-max-sm {
+      grid-template-columns: 1fr;
+    }
+  }
+}

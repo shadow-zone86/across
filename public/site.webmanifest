@@ -1,0 +1,22 @@
+{
+  "name": "Атомстрой — инфопанель строительства",
+  "short_name": "Атомстрой",
+  "description": "Интерактивная инфопанель строительства Росатома: карта проектов, аналитика и паспорта строек.",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050919",
+  "theme_color": "#050919",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

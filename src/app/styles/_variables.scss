@@ -1,0 +1,100 @@
+// =============================================================================
+// Variables: палитра + шкалы + типографика
+// =============================================================================
+
+@forward 'palette';
+@use 'palette' as *;
+
+// =============================================================================
+// Spacing scale (base 4px)
+// =============================================================================
+
+$spacing-base: 4px !default;
+$spacing-2: 2px !default;
+$spacing-4: 4px !default;
+$spacing-xs: 8px !default;
+$spacing-sm: 12px !default;
+$spacing-md: 16px !default;
+$spacing-lg: 24px !default;
+$spacing-xl: 32px !default;
+$spacing-xxl: 48px !default;
+$spacing-3xl: 64px !default;
+$spacing-4xl: 80px !default;
+$spacing-5xl: 120px !default;
+
+// =============================================================================
+// Breakpoints
+// =============================================================================
+
+$breakpoint-sm: 560px !default;
+$breakpoint-md: 768px !default;
+$breakpoint-lg: 1024px !default;
+$breakpoint-xl: 1200px !default;
+$breakpoint-xxl: 1440px !default;
+
+// =============================================================================
+// Typography
+// =============================================================================
+
+$font-family-base: var(--font-family-base) !default;
+$font-size-base: 16px !default;
+$line-height-base: 1.55 !default;
+
+$font-size-2xs: 0.6875rem !default; // 11px
+$font-size-xs: 0.75rem !default;    // 12px
+$font-size-sm: 0.875rem !default;   // 14px
+$font-size-md: 1rem !default;       // 16px
+$font-size-lg: 1.125rem !default;   // 18px
+$font-size-xl: 1.375rem !default;   // 22px
+$font-size-2xl: 1.75rem !default;   // 28px
+$font-size-3xl: 2.25rem !default;   // 36px
+
+$font-size-fluid-display: clamp(2.75rem, 6.2vw, 5.75rem) !default; // 44–92px
+$font-size-fluid-title: clamp(2rem, 4.2vw, 3.5rem) !default;       // 32–56px
+$font-size-fluid-heading: clamp(1.5rem, 2.6vw, 2.125rem) !default; // 24–34px
+$font-size-fluid-lead: clamp(1rem, 1.35vw, 1.1875rem) !default;    // 16–19px
+
+$font-weight-regular: 400 !default;
+$font-weight-medium: 500 !default;
+$font-weight-semibold: 600 !default;
+$font-weight-bold: 700 !default;
+
+// =============================================================================
+// Радиусы и контейнер
+// =============================================================================
+
+$radius-xs: 8px !default;
+$radius-sm: 12px !default;
+$radius-md: 16px !default;
+$radius-lg: 20px !default;
+$radius-xl: 28px !default;
+$radius-2xl: 36px !default;
+$radius-pill: 999px !default;
+$radius-round: 50% !default;
+
+$container-max-width: 1320px !default;
+$container-padding: $spacing-xl !default;
+$container-padding-mobile: 20px !default;
+
+// =============================================================================
+// Motion
+// =============================================================================
+
+$duration-fast: 0.18s !default;
+$duration-base: 0.28s !default;
+$duration-slow: 0.5s !default;
+$duration-reveal: 0.7s !default;
+$ease-standard: cubic-bezier(0.22, 1, 0.36, 1) !default;
+$ease-in-out: cubic-bezier(0.65, 0, 0.35, 1) !default;
+
+// =============================================================================
+// Z-index scale
+// =============================================================================
+
+$z-index-base: 1 !default;
+$z-index-decor: 2 !default;
+$z-index-content: 3 !default;
+$z-index-sticky: 20 !default;
+$z-index-header: 100 !default;
+$z-index-drawer: 140 !default;
+$z-index-modal: 200 !default;
