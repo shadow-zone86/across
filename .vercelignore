@@ -1,0 +1,11 @@
+.nuxt
+.output
+.nitro
+.data
+.cache
+coverage
+dist
+node_modules
+.vercel
+.env*
+*.log
