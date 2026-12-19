@@ -6,7 +6,7 @@ export const SITE_NAME = 'Атомстрой';
 export const SITE_TITLE = 'Атомстрой — инфопанель строительства Росатома';
 export const SITE_DESCRIPTION =
   'Интерактивная инфопанель строительства Росатома: карта проектов, мощность, готовность энергоблоков и ключевые показатели портфеля.';
-export const SITE_URL = 'https://atomstroy.example';
+export const SITE_URL = 'https://across-plum.vercel.app';
 export const SITE_LANG = 'ru';
 export const SITE_LOCALE = 'ru_RU';
 export const SITE_OG_LOCALE = 'ru_RU';

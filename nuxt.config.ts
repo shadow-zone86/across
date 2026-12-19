@@ -29,7 +29,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       appVersion: pkg.version,
-      siteUrl: SITE_URL,
+      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || SITE_URL,
     },
   },
 
